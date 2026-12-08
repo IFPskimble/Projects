@@ -67,7 +67,7 @@ Vite picks up every `projects/<slug>/index.html` automatically. Use relative lin
 
 One-time repository settings:
 
-1. **Settings → Pages → Build and deployment → Source: GitHub Actions.** The workflow does not publish until this is set. The first successful run on `main` creates the `github-pages` environment.
+1. **Settings → Pages → Build and deployment → Source: GitHub Actions.** Pull request checks only install, test, and build, so they pass before Pages exists. The deploy job on `main` asks `actions/configure-pages` to enable the site; if that step is refused, set the source here and re-run the workflow. The first successful deploy creates the `github-pages` environment.
 2. The repository needs to be **public**, or on a GitHub plan that allows Pages for private repositories. A private repository on GitHub Free will not serve the site.
 
 The Vite `base` is `/Projects/` because this is a project site (`https://<user>.github.io/Projects/`), not a user site at the domain root.
