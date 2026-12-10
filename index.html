@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projects · Seth Kimble</title>
+    <meta
+      name="description"
+      content="Public finance tools by Seth Kimble: a lender scorecard, business calculators, and simplified valuation models. Educational, with sample data only."
+    />
+    <meta name="theme-color" content="#10241d" />
+    <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <script type="module" src="/src/pages/home.ts"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="./">
+          <span class="mark" aria-hidden="true">SK</span>
+          <span>
+            <span class="brand-name">Seth Kimble</span>
+            <span class="brand-sub">Projects</span>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#work-heading">Projects</a>
+          <a href="https://github.com/IFPskimble">GitHub</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <div class="wrap">
+        <section class="hero">
+          <p class="eyebrow">Seth Kimble · Small-business advisory</p>
+          <h1>Tools for reading a small business.</h1>
+          <p class="lede">
+            Public projects you can open, try, and keep building on. Each one runs in the browser. The numbers are samples, or figures you enter yourself.
+          </p>
+        </section>
+        <section aria-labelledby="work-heading">
+          <h2 id="work-heading">Projects</h2>
+          <div id="project-list"></div>
+          <noscript>
+            <p>These tools need JavaScript. They still run entirely in your browser.</p>
+            <ul>
+              <li><a href="projects/lender-scoring/">Lender Scoring Model</a></li>
+              <li><a href="projects/business-calculators/">Business Calculators</a></li>
+              <li><a href="projects/valuation/">Simplified Valuation Models</a></li>
+            </ul>
+          </noscript>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          Educational tools only. They use sample or hypothetical inputs, and they are not financial, tax, credit, legal, or valuation advice. Nothing here is an appraisal or a credit decision.
+        </p>
+        <p><a href="https://github.com/IFPskimble">GitHub · IFPskimble</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
