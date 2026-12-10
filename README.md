@@ -37,10 +37,10 @@ Requires Node.js 22 or newer.
 ```bash
 npm install
 npm test
-npm run dev
+npm start
 ```
 
-Open [http://localhost:5173/Projects/](http://localhost:5173/Projects/). The `/Projects/` base path matches the GitHub project-site URL, so asset and page links behave the same locally and in production.
+`npm start` and `npm run dev` are the same command. Open [http://127.0.0.1:5173/Projects/](http://127.0.0.1:5173/Projects/). A request to `http://127.0.0.1:5173/` is redirected there. The `/Projects/` base path matches the GitHub project-site URL, so asset and page links behave the same locally and in production.
 
 ```bash
 npm run build
